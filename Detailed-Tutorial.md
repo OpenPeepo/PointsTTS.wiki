@@ -1,5 +1,5 @@
 # How to use PointsTTS
-_This tutorial takes about **10 minutes** to complete._
+_This tutorial takes about **6 minutes** to complete._
 
 ***
 
