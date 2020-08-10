@@ -50,7 +50,7 @@ Now, go back to our website. If you see this, you did everything right:
 <img src="https://i.imgur.com/UoUhU5u.png" height="70%" width="70%">
 
 Here's what all of these do:
-- The menu labelled "**Which TTS voice?**" allows you to choose the default TTS voice. _(Note: Only if viewers don't specify a voice.)_
+- The menu labelled "**Which TTS voice?**" allows you to choose the default TTS voice. _(Note: Only if viewers don't [specify a voice](https://github.com/OpenPeepo/PointsTTS/wiki/Available-voices).)_
 - The "**Tutorial**" button takes you to the TLDR version of this tutorial.
 - The "**Made by IPat**" button is shameless plugging by me.
 - The "**Ready to go!**" button should be pressed in the next step.
