@@ -3,7 +3,7 @@ _This tutorial takes about **3 minutes** to complete._
 
 ***
 > ### Too confusing?
-> Take some time to read [the detailed tutorial](https://github.com/OpenPeepo/PointsTTS/wiki/Detailed-Tutorial) instead.
+> Read [the detailed tutorial](https://github.com/OpenPeepo/PointsTTS/wiki/Detailed-Tutorial) instead.
 ***
 
 ### Step 1
