@@ -1,8 +1,8 @@
 # How to use PointsTTS
 _This tutorial takes about **3 minutes** to complete._
 
-## Too confusing?
-Take some time to read [the detailed tutorial](https://github.com/OpenPeepo/PointsTTS/wiki/Detailed-Tutorial) instead.
+> ### Too confusing?
+> Take some time to read [the detailed tutorial](https://github.com/OpenPeepo/PointsTTS/wiki/Detailed-Tutorial) instead.
 
 ***
 
