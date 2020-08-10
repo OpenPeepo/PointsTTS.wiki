@@ -1,3 +1,3 @@
-_Creator:_ **IPat**
+_Creator:_ **[ThisIsIPat](https://github.com/ThisIsIPat)**
 
-_Contributors:_ **IPat**
+_Contributors:_ **[ThisIsIPat](https://github.com/ThisIsIPat)**
